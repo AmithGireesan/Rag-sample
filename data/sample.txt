@@ -1,0 +1,19 @@
+Aurora Robotics — Internal Knowledge Base
+
+Company Overview
+Aurora Robotics was founded in 2021 by Dr. Elena Vance and Marcus Chen in Portland, Oregon. The company specializes in autonomous agricultural drones and soil-monitoring sensors for small and mid-sized farms.
+
+Flagship Products
+1. TerraScout X4 Drone:
+   - Flight time: 52 minutes per battery charge.
+   - Payload capacity: 4.5 kilograms.
+   - Top cruising speed: 18 meters per second.
+   - Features multispectral imaging to detect early-stage crop stress and nitrogen deficiency.
+
+2. SoilPulse Mini Sensor:
+   - Battery life: 36 months using a replaceable lithium cell.
+   - Measures soil moisture, pH level, and root-zone temperature every 15 minutes.
+   - Communicates over LoRaWAN with an effective range of up to 8 kilometers.
+
+Support and Warranty Policy
+All Aurora Robotics hardware includes a standard 24-month limited warranty covering manufacturing defects. Replacement sensors are shipped within 48 hours of an approved support ticket. Customers can reach technical support Monday through Friday, 8:00 AM to 6:00 PM Pacific Time, at support@aurorarobotics.example.
